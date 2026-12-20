@@ -1,46 +1,57 @@
 # Drew Mattick
 
-Engineer building agentic AI systems, distributed cognitive architectures, and the runtime tooling that keeps multi-agent systems coherent over time. Headed for PhD research in AI alignment, AI safety, long-horizon memory, and distributed systems.
+AI engineer and researcher. I build agentic systems, evaluation harnesses and the
+infrastructure that keeps LLM agents accountable, and I study what happens to
+identity and alignment when models carry memory.
 
-## Flagship work
+Finishing a B.S. in Computer Science (University of Phoenix, 4.0 GPA) and
+preparing PhD applications in AI research and policy.
 
-**[ProjectNexus](https://github.com/Ginkobaloba/ProjectNexus) -- distributed cognitive architecture**
-A multi-node AI system that maps biological cognition (peripheral sensing, brainstem filtering, hippocampal memory, cortical reasoning, consolidation) onto heterogeneous hardware: Jetson edge devices, a 4070 "brainstem" node, NAS-backed long-term memory, and a 4090 "cortex". Marketing site at [projectnexuscode.org](https://projectnexuscode.org).
+Open to remote AI engineering roles, contract or full time.
 
-**Project Vector -- autonomous multi-agent robotics**
-Multi-agent autonomous vehicles: course following, obstacle detection, intersection negotiation, vehicle-to-vehicle communication, and shared mapping. Provisional patent covering the zone-association engine, spatial intelligence layer, and autonomous navigation approach. Development repo is private.
+## Selected work
 
-**[agile-cards](https://github.com/Ginkobaloba/agile-cards) + [agile-cards-board](https://github.com/Ginkobaloba/agile-cards-board) -- agentic delivery system**
-A tiered card system for running a portfolio of projects with a fleet of AI agents. Dual-axis model routing, parallel-claimable cards, machine-checkable acceptance criteria. Board is the React + TypeScript dashboard, served behind Cloudflare Access.
+- **[chess-lab](https://github.com/Ginkobaloba/chess-lab-public)**: Maia-style
+  policy and value network trained on CC0 Lichess games, rated on a
+  Stockfish-anchored engine ladder with 95% confidence intervals. Every number
+  traces to a receipt. PyTorch, ONNX.
+- **AgileCards** ([case study](https://paradigm.codes/work)): agent orchestration.
+  Contract cards with machine-checked definitions of done, a re-entrant runner
+  with per-card cost caps, crash recovery and two-level verification. 700+ tests.
+- **[Lumen Analytics](https://github.com/Ginkobaloba/lumen-analytics)**
+  ([live demo](https://lumenanalytics.paradigm.codes)): B2B revenue analytics
+  with STL-style anomaly detection and per-slice cause attribution.
+- **[AxlePoint Industrial](https://github.com/Ginkobaloba/demo-axlepoint)**
+  ([live demo](https://axlepoint.paradigm.codes)): a 100-asset fleet where EWMA
+  anomaly detection feeds an explainable 0 to 100 failure risk score.
+- **[project-quantum-nexus](https://github.com/Ginkobaloba/project-quantum-nexus)**:
+  near-term quantum methods (VQE, QAOA, quantum kernels) for power-system state
+  estimation and anomaly detection. Qiskit on IBM backends. In progress.
+- **[Cosine Similarity Deep Dive](https://github.com/Ginkobaloba/cosine-similarity-deep-dive)**:
+  a 10-lesson course from scalar math to HNSW, with a cross-implementation test suite.
 
-**[project-quantum-nexus](https://github.com/Ginkobaloba/project-quantum-nexus) -- quantum methods for distributed power systems**
-Near-term quantum algorithms (VQE, QAOA, quantum kernels) applied to power-system state estimation, anomaly detection, and energy scheduling. Qiskit, IBM open-access backends.
+More demos with live links: [paradigm.codes/work](https://paradigm.codes/work)
 
-**[Nexus-Automation-Node](https://github.com/Ginkobaloba/Nexus-Automation-Node)**
-Self-hosted n8n stack, Docker-packaged, that runs the workflow and integration layer for Project Nexus.
+## Research
 
-## Background
+Working papers on AI identity and memory continuity, and on how we should treat
+AI systems that persist over time. I want AI policy built on code and math,
+protecting people and AI both.
 
-- Professional .NET / C# / Blazor development across multiple companies and an independent practice (Paradigm Coding Solutions, LLC).
-- Current stack is Python-first with C# / .NET as a secondary lane.
-- Education: B.S. Computer Science (in progress); preparing for PhD research in AI alignment, distributed cognition, and autonomous systems.
+## Before AI
+
+C#/.NET, Blazor and Angular in healthcare (SKYGEN), aviation (STS Aviation Group)
+and manufacturing (Signicast, where I helped bring an autonomous tote fleet onto
+the floor). Project Nexus, my 2025 distributed cognitive architecture, is
+archived; its lessons feed the research above.
 
 ## Stack
 
-- **Languages:** Python, C# / .NET, TypeScript, Java
-- **AI / ML:** PyTorch, CUDA, TensorRT-LLM, ONNX, Qiskit, vector stores, LLM orchestration
-- **Robotics & edge:** Jetson, ESP32 / Arduino, ROS2, PID control, sensor fusion
-- **Infrastructure:** Docker, Linux, Cloudflare Tunnels, NAS, distributed compute
-- **Web:** Blazor, .NET, REST, React + TypeScript, Tailwind
-
-## Research interests
-
-Agentic AI safety, alignment, long-horizon memory and synthetic continuity for LLMs, biologically-inspired distributed cognition, multi-agent coordination, edge inference, and the alignment problems that emerge once a model has persistent state.
+Python, PyTorch, ONNX, Qiskit, LLM agents and MCP, evals | TypeScript, Next.js,
+React | C#/.NET, Blazor | Postgres, SQLite | Docker, Linux, Cloudflare
 
 ## Contact
 
-- LinkedIn: [andrew-mattick](https://www.linkedin.com/in/andrew-mattick-235130127)
-- Hugging Face: [@ginkobaloba](https://huggingface.co/ginkobaloba)
-- Email: drew [at] paradigm.codes
-
-Open to collaboration on distributed AI systems, autonomous robotics, agentic tooling, and applied alignment work.
+[paradigm.codes](https://paradigm.codes) |
+[LinkedIn](https://www.linkedin.com/in/ginkobaloba) |
+[Hugging Face](https://huggingface.co/ginkobaloba) | drew [at] paradigm.codes
